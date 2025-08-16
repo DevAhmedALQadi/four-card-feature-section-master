@@ -4,6 +4,7 @@
 body {
     margin: 0;
     font-family: "Poppins", sans-serif;
+    background-color: #FAFAFA;
 }
 main {
    width: 1114px;
@@ -11,7 +12,7 @@ main {
 }
 header {
     text-align: center;
-    padding: 80px;
+    padding: 64px;
 }
 header h3 {
     font-size: 36px;
@@ -19,14 +20,14 @@ header h3 {
     letter-spacing: 0.25px;
     color: #4D4F62;
     font-weight: normal;
-    margin: 15px auto;
+    margin: 10px auto;
 }
 header h2 {
     font-size: 36px;
     line-height: 140%;
     letter-spacing: 0.25px;
     color: #4D4F62;
-    margin: 15px auto;
+    margin: 10px auto;
     
 }
 header p {
@@ -47,6 +48,8 @@ header p {
     padding: 32px;
     position: relative;
     border-radius: 8px;
+    width: 350px;
+    height: 235px;
 
   }
   .boxes .box img {
